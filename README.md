@@ -34,6 +34,7 @@ Outside work I tinker with old calculators, microcontrollers, home networking, s
 
 | Project | Description |
 | --- | --- |
+| [keyswapper](https://github.com/ticklemynausea/keyswapper) | A friendly face for macOS's native `hidutil`: remap keys on any keyboard from a menu bar app |
 | [WindowPilot.spoon](https://github.com/ticklemynausea/WindowPilot.spoon) | Window management utilities for Hammerspoon |
 | [netkill](https://github.com/ticklemynausea/netkill) | Kill processes bound to local TCP/UDP sockets |
 | [youtube-tv-ua-spoof](https://github.com/ticklemynausea/youtube-tv-ua-spoof) | Access the YouTube TV web interface by spoofing the user agent |
